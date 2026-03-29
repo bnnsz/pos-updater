@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox alignment="CENTER" prefHeight="102.0" prefWidth="672.0" spacing="20.0" styleClass="main-pane" stylesheets="@application.css" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.bizstudio.UpdaterController">
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+    </padding>
+
+    <Label fx:id="messageText" text="Please wait">
+      <font>
+         <Font name="System Bold" size="16.0" />
+      </font></Label>
+   <ProgressBar fx:id="progressBar" maxWidth="1.7976931348623157E308" minHeight="24.0" prefHeight="21.0" progress="0.0" />
+   <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0" spacing="5.0">
+      <children>
+         <Button fx:id="cancelButton" mnemonicParsing="false" text="CANCEL">
+            <styleClass>
+               <String fx:value="btn" />
+               <String fx:value="btn-danger" />
+            </styleClass>
+         </Button>
+         <Button fx:id="okButton" mnemonicParsing="false" text="OK">
+            <styleClass>
+               <String fx:value="btn" />
+               <String fx:value="btn-default" />
+            </styleClass>
+         </Button>
+      </children>
+   </HBox>
+</VBox>

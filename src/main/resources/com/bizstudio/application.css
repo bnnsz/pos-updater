@@ -1,0 +1,60 @@
+.btn-default{
+    -fx-background-color:darkcyan;
+    -fx-text-fill:white;
+}
+
+.btn-danger{
+    -fx-background-color: #f55757;
+    -fx-text-fill:white;
+}
+
+.btn {
+    -fx-focus-transversable: false;
+    -fx-background-width: 0;
+    -fx-effect: dropshadow(three-pass-box, rgba(50,50,50,0.3), 3, 0, 0, 0);
+    -fx-border-radius: 20px;
+    -fx-background-radius:20px;
+    -fx-pref-width:  200px;
+    -fx-pref-height: 25px;
+    -fx-max-width: 300px;
+    -fx-min-width: 50px;
+    -fx-max-height: 30px;
+    -fx-min-height: 30px;
+    -fx-font-size: 12px;
+}
+
+.btn:pressed{
+    -fx-scale-x: 0.98;
+    -fx-scale-y: 0.98;
+    -fx-effect: innershadow(three-pass-box, rgba(0,0,0,0.3), 6, 0, 0, 0);
+}
+
+.progress-bar{
+    -fx-background-color: transparent;
+    -fx-text-fill:white;
+}
+
+.progress-bar:determinate > .track{
+    -fx-background-color: transparent;
+}
+
+.progress-bar:determinate > .bar{
+    -fx-background-color: darkcyan;
+}
+
+.progress-bar:indeterminate > .track{
+    -fx-border-color: darkcyan;
+    -fx-border-width: 1px;
+    -fx-background-color: transparent;
+}
+
+.progress-bar:indeterminate > .bar{
+    //fade darkcyan and transparent
+    -fx-background-color: linear-gradient(to left, transparent 0%, darkcyan 100%);
+}
+
+.main-pane {
+    -fx-background-color: #ffffff;
+}
+
+
